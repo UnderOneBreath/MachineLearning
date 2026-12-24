@@ -220,7 +220,7 @@ fig, axes = plt.subplots(1, 2, figsize=(13, 4))
 axes[0].plot(leaf_sizes, leaf_table["accuracy train"], "o-", color=COLORS[1], label="train")
 axes[0].errorbar(leaf_sizes, leaf_table["CV accuracy"], yerr=leaf_table["CV std"], fmt="s--",
                  color=COLORS[0], capsize=3, label="CV")
-axes[0].set_xscale("log")
+axes[0].set_xlabel("count")
 axes[0].set_xlabel("min_samples_leaf (лог. шкала)")
 axes[0].set_ylabel("accuracy")
 axes[0].set_title("Качество и минимальный размер листа")
